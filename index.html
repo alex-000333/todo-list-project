@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+
+        <!-- Task Input Form -->
+        <form class="task-input" id="taskForm">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                aria-label="Task name"
+            >
+
+            <input
+                type="date"
+                id="taskDate"
+                aria-label="Task date"
+            >
+
+            <input
+                type="time"
+                id="taskTime"
+                aria-label="Task time"
+            >
+
+            <button type="submit">Add Task</button>
+
+        </form>
+
+
+        <!-- Task Summary -->
+        <div class="task-summary">
+
+            <div>
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div>
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div>
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+
+        </div>
+
+
+        <!-- Task List -->
+        <div class="task-section">
+
+            <h2>My Tasks</h2>
+            
+            <div class="task-filters">
+    <button type="button" class="active" onclick="filterTasks('all')">All</button>
+    <button type="button" onclick="filterTasks('pending')">Pending</button>
+    <button type="button" onclick="filterTasks('completed')">Completed</button>
+</div>
+
+            <button
+                type="button"
+                class="clear-btn"
+                onclick="clearCompletedTasks()"
+            >
+                Clear Completed Tasks
+            </button>
+
+            <ul id="taskList">
+                <!-- Tasks will appear here -->
+            </ul>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>Stay focused. Get things done!</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
